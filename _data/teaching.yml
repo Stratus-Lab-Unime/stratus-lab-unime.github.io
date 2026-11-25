@@ -48,6 +48,12 @@
     archive_1: https://drive.google.com/drive/folders/19wuUuArBTbhi1hpOWUDAXQ4I7mww5mTy
     archive_2: https://drive.google.com/drive/folders/1wdfgNtqygGgs8Fym3zvkRnAkh5R5IIe-
     archive_3: https://drive.google.com/drive/folders/1BBWfuju_t2m774QvXoGM7asBNmHu_0L0
+    # Materiale per la terza prova, che esiste solo nel corso di Elettronica e
+    # Informatica: la pagina di Biomedica, che si ferma alla seconda, non lo usa.
+    rubrica: https://drive.google.com/drive/folders/1I6DOW2Lf80CEe0IOoz-vk9savlJ9k27n
+    esercitazione_1: https://drive.google.com/drive/folders/1m8Zsbk5C_njmn6Krrqa-1TzFVTQa3vAP
+    esercitazione_2: https://drive.google.com/drive/folders/19BEeYq-VGrp7VHiU2xnTcpwYIxDOnozD
+    esempi: https://drive.google.com/drive/folders/1pQMB7EavBvC95HHAsfCiqMUalv8KFKpN
 
 - id: fondamenti-informatica-biomedica
   status: current
