@@ -30,6 +30,7 @@ ACRONYMS = {
     "Mswim": "MSWiM", "Ncca": "NCCA", "Obd": "OBD", "Percom": "PerCom",
     "Rtsi": "RTSI", "Sca": "SCA", "Scalcom": "ScalCom", "Simutools": "SimuTools",
     "Sin": "SIN", "Smartcomp": "SmartComp", "Smartdata": "SmartData",
+    "Techdefense": "TechDefense",
     "Uic": "UIC", "Valuetools": "ValueTools", "Waina": "WAINA", "Wd": "WD",
     "Wetice": "WETICE", "Wf": "WF", "Wispnet": "WiSPNET", "Wowmom": "WoWMoM",
     "Wseas": "WSEAS", "Wt": "WT",

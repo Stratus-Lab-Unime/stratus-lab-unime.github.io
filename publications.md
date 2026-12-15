@@ -84,9 +84,14 @@ permalink: /publications/
     <div class="pub-venue">Proceedings IEEE International Conference on Smart Computing Workshops and Other Affiliated Events SmartComp Companion<span class="pub-year">2026</span></div>
   </li>
   <li class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1109/TNSM.2026.3734694" target="_blank">Trustless SLA Enforcement and Roaming in LoRaWAN through Smart Contracts</a></div>
-    <div class="pub-authors">Marco Garofalo, Luca D'Agati, Laura García, Rafael Asorey-Cacheda, Antonio Javier Garcia-Sanchez, Joan Garcia-Haro, Antonio Puliafito, Giovanni Merlino, Francesco Longo</div>
+    <div class="pub-title"><a href="https://doi.org/10.1109/TNSM.2026.3734694" target="_blank">Trustless SLA Enforcement and Roaming in LoRaWAN Through Smart Contracts</a></div>
+    <div class="pub-authors">Marco Garofalo, Luca D’Agati, Laura García, Rafael Asorey-Cacheda, Antonio Javier Garcia-Sanchez, Joan Garcia-Haro, Antonio Puliafito, Giovanni Merlino, Francesco Longo</div>
     <div class="pub-venue">IEEE Transactions on Network and Service Management<span class="pub-year">2026</span></div>
+  </li>
+  <li class="pub-item">
+    <div class="pub-title"><a href="https://doi.org/10.1109/IGARSS60577.2026.11730310" target="_blank">Hyperspectral ML Analysis for Smart Nutrient Estimation in Apple Leaves: The DEMETRA Field Campaign</a></div>
+    <div class="pub-authors">Eleni Ioanna Koutsovili, Giovanni Lombardo, Hafsa El Horri, Salvatore Maresca, Salvatore Serrano, Francesco Longo, Damiano Remorini, Stefania Matteoli</div>
+    <div class="pub-venue">International Geoscience and Remote Sensing Symposium IGARSS<span class="pub-year">2026</span></div>
   </li>
   <li class="pub-item">
     <div class="pub-title"><a href="https://doi.org/10.1109/ACCESS.2026.3683791" target="_blank">Critical Analysis of Energy Consumption in Neuro-Computational Systems</a></div>
@@ -139,14 +144,19 @@ permalink: /publications/
     <div class="pub-venue">IEEE International Conference on Pervasive Computing and Communications Workshops PerCom Workshops<span class="pub-year">2025</span></div>
   </li>
   <li class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1109/IOLTS65288.2025.11116870" target="_blank">Autoencoder-Based Detection of Physical-Layer Anomalies in Automotive CAN Networks</a></div>
-    <div class="pub-authors">Antonio Battaglia, Nicasio Canino, Pierpaolo Dini, Giovanni Lombardo, Francesco Longo, Daniele Rossi</div>
-    <div class="pub-venue">Proceedings IEEE 31st International Symposium on On-Line Testing and Robust System Design IOLTS<span class="pub-year">2025</span></div>
+    <div class="pub-title"><a href="https://doi.org/10.1109/TechDefense67306.2025.11721037" target="_blank">An Adaptive and Resilience-Preserving Peer-to-Peer IoT Network for Wildfire Monitoring</a></div>
+    <div class="pub-authors">Marco Garofalo, Giuseppe Tricomi, Pasquale De Meo, Giovanni Merlino, Francesco Longo, Antonio Puliafito</div>
+    <div class="pub-venue">2025 IEEE International Workshop on Technologies for Defense and Security TechDefense 2025 Proceedings<span class="pub-year">2025</span></div>
   </li>
   <li class="pub-item">
     <div class="pub-title"><a href="https://doi.org/10.1109/CCGridW65158.2025.00028" target="_blank">IoT Orchestration in the Compute Continuum: Integrating Kubernetes with Stack4Things</a></div>
     <div class="pub-authors">Luca D'agati, Giuseppe Tricomi, Michele Arena, Francesco Longo, Antonio Puliafito, Giovanni Merlino</div>
     <div class="pub-venue">Proceedings IEEE 25th International Symposium on Cluster Cloud and Internet Computing Workshops CCGridW<span class="pub-year">2025</span></div>
+  </li>
+  <li class="pub-item">
+    <div class="pub-title"><a href="https://doi.org/10.1109/IOLTS65288.2025.11116870" target="_blank">Autoencoder-Based Detection of Physical-Layer Anomalies in Automotive CAN Networks</a></div>
+    <div class="pub-authors">Antonio Battaglia, Nicasio Canino, Pierpaolo Dini, Giovanni Lombardo, Francesco Longo, Daniele Rossi</div>
+    <div class="pub-venue">Proceedings IEEE 31st International Symposium on On-Line Testing and Robust System Design IOLTS<span class="pub-year">2025</span></div>
   </li>
   <li class="pub-item">
     <div class="pub-title"><a href="https://doi.org/10.1109/SMARTCOMP65954.2025.00114" target="_blank">Decentralized Traffic Management Through a Hybrid Incremental and Federated Learning Approach</a></div>
@@ -199,14 +209,14 @@ permalink: /publications/
 
 <ul class="pub-list">
   <li class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.3390/s24103022" target="_blank">MocapMe: DeepLabCut-Enhanced Neural Network for Enhanced Markerless Stability in Sit-to-Stand Motion Capture</a></div>
-    <div class="pub-authors">Dario Milone, Francesco Longo, Giovanni Merlino, Cristiano De Marchis, Giacomo Risitano, Luca D’Agati</div>
-    <div class="pub-venue">Sensors<span class="pub-year">2024</span></div>
-  </li>
-  <li class="pub-item">
     <div class="pub-title"><a href="https://doi.org/10.1016/j.future.2023.12.029" target="_blank">FaaS for IoT: Evolving Serverless towards Deviceless in I/Oclouds</a></div>
     <div class="pub-authors">Giovanni Merlino, Giuseppe Tricomi, Luca D'Agati, Zakaria Benomar, Francesco Longo, Antonio Puliafito</div>
     <div class="pub-venue">Future Generation Computer Systems<span class="pub-year">2024</span></div>
+  </li>
+  <li class="pub-item">
+    <div class="pub-title"><a href="https://doi.org/10.3390/s24103022" target="_blank">MocapMe: DeepLabCut-Enhanced Neural Network for Enhanced Markerless Stability in Sit-to-Stand Motion Capture</a></div>
+    <div class="pub-authors">Dario Milone, Francesco Longo, Giovanni Merlino, Cristiano De Marchis, Giacomo Risitano, Luca D’Agati</div>
+    <div class="pub-venue">Sensors<span class="pub-year">2024</span></div>
   </li>
   <li class="pub-item">
     <div class="pub-title"><a href="https://doi.org/10.1109/SMARTCOMP61445.2024.00033" target="_blank">Enhancing UAV Operational Efficiency through Cloud Computing and Autopilot System Integration</a></div>
@@ -304,14 +314,14 @@ permalink: /publications/
     <div class="pub-venue">Proceedings IEEE International Conference on Smart Computing SmartComp<span class="pub-year">2022</span></div>
   </li>
   <li class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1109/SMARTCOMP55677.2022.00073" target="_blank">3D Marketplace: Distributed Attestation of 3D Designs on Blockchain</a></div>
-    <div class="pub-authors">Nachiket Tapas, Sofia Belikovetsky, Francesco Longo, Antonio Puliafito, Asaf Shabtai, Yuval Elovici</div>
-    <div class="pub-venue">Proceedings IEEE International Conference on Smart Computing SmartComp<span class="pub-year">2022</span></div>
-  </li>
-  <li class="pub-item">
     <div class="pub-title"><a href="https://doi.org/10.1109/ICCCN54977.2022.9868902" target="_blank">Interfacing Intelligent Personal Assistant to SDI/O with one click</a></div>
     <div class="pub-authors">Giuseppe Tricomi, Luca D'Agati, Zakaria Benomar, Francesco Longo, Giovanni Merlino, Antonio Puliafito</div>
     <div class="pub-venue">Proceedings International Conference on Computer Communications and Networks ICCCN<span class="pub-year">2022</span></div>
+  </li>
+  <li class="pub-item">
+    <div class="pub-title"><a href="https://doi.org/10.1109/SMARTCOMP55677.2022.00073" target="_blank">3D Marketplace: Distributed Attestation of 3D Designs on Blockchain</a></div>
+    <div class="pub-authors">Nachiket Tapas, Sofia Belikovetsky, Francesco Longo, Antonio Puliafito, Asaf Shabtai, Yuval Elovici</div>
+    <div class="pub-venue">Proceedings IEEE International Conference on Smart Computing SmartComp<span class="pub-year">2022</span></div>
   </li>
   <li class="pub-item">
     <div class="pub-title"><a href="https://doi.org/10.1109/ISC255366.2022.9922581" target="_blank">Traffic Condition Estimation at the Smart City Edge using Deep Learning: A Ro-Pax Terminal Case Study</a></div>
@@ -634,13 +644,13 @@ permalink: /publications/
     <div class="pub-venue">Proceedings of the 2016 ITU Kaleidoscope Academic Conference ICTs for A Sustainable World ITU WT<span class="pub-year">2017</span></div>
   </li>
   <li class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.4108/eai.25-10-2016.2266600" target="_blank">Quantitative evaluation of Cloud-based network virtualization mechanisms for IoT</a></div>
-    <div class="pub-authors">Giovanni Merlino, Francesco Longo, Salvatore Distefano, Dario Bruneo, Antonio Puliafito</div>
+    <div class="pub-title"><a href="https://doi.org/10.4108/eai.25-10-2016.2266805" target="_blank">Resiliency quantification for large scale systems: An IaaS cloud use case</a></div>
+    <div class="pub-authors">Rahul Ghosh, Francesco Longo, Vijay K. Naik, Andrew J. Rindos, Kishor S. Trivedi</div>
     <div class="pub-venue">ValueTools 2016 10th EAI International Conference on Performance Evaluation Methodologies and Tools<span class="pub-year">2017</span></div>
   </li>
   <li class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.4108/eai.25-10-2016.2266805" target="_blank">Resiliency quantification for large scale systems: An IaaS cloud use case</a></div>
-    <div class="pub-authors">Rahul Ghosh, Francesco Longo, Vijay K. Naik, Andrew J. Rindos, Kishor S. Trivedi</div>
+    <div class="pub-title"><a href="https://doi.org/10.4108/eai.25-10-2016.2266600" target="_blank">Quantitative evaluation of Cloud-based network virtualization mechanisms for IoT</a></div>
+    <div class="pub-authors">Giovanni Merlino, Francesco Longo, Salvatore Distefano, Dario Bruneo, Antonio Puliafito</div>
     <div class="pub-venue">ValueTools 2016 10th EAI International Conference on Performance Evaluation Methodologies and Tools<span class="pub-year">2017</span></div>
   </li>
   <li class="pub-item">
@@ -834,14 +844,14 @@ permalink: /publications/
     <div class="pub-venue">Lecture Notes in Computer Science<span class="pub-year">2014</span></div>
   </li>
   <li class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1109/TSC.2013.44" target="_blank">Stochastic model driven capacity planning for an infrastructure-as-a-service cloud</a></div>
-    <div class="pub-authors">Rahul Ghosh, Francesco Longo, Ruofan Xia, Vijay K. Naik, Kishor S. Trivedi</div>
-    <div class="pub-venue">IEEE Transactions on Services Computing<span class="pub-year">2014</span></div>
-  </li>
-  <li class="pub-item">
     <div class="pub-title"><a href="https://doi.org/10.1109/TCC.2014.2310737" target="_blank">Scalable analytics for IaaS cloud availability</a></div>
     <div class="pub-authors">Rahul Ghosh, F. Longo, Flavio Frattini, Stefano Russo, S. Trivedi Kishor</div>
     <div class="pub-venue">IEEE Transactions on Cloud Computing<span class="pub-year">2014</span></div>
+  </li>
+  <li class="pub-item">
+    <div class="pub-title"><a href="https://doi.org/10.1109/TSC.2013.44" target="_blank">Stochastic model driven capacity planning for an infrastructure-as-a-service cloud</a></div>
+    <div class="pub-authors">Rahul Ghosh, Francesco Longo, Ruofan Xia, Vijay K. Naik, Kishor S. Trivedi</div>
+    <div class="pub-venue">IEEE Transactions on Services Computing<span class="pub-year">2014</span></div>
   </li>
 </ul>
 
@@ -969,11 +979,6 @@ permalink: /publications/
     <div class="pub-venue">Proceedings of IEEE International Symposium on High Assurance Systems Engineering<span class="pub-year">2010</span></div>
   </li>
   <li class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1109/WD.2010.5657711" target="_blank">Reliability assessment of wireless sensor nodes with non-linear battery discharge</a></div>
-    <div class="pub-authors">Dario Bruneo, Salvatore Distefano, Francesco Longo, Antonio Puliafito, Marco Scarpa</div>
-    <div class="pub-venue">2010 IFIP Wireless Days WD<span class="pub-year">2010</span></div>
-  </li>
-  <li class="pub-item">
     <div class="pub-title"><a href="https://doi.org/10.1109/WETICE.2010.45" target="_blank">VO-level performance analysis of gLite Grids</a></div>
     <div class="pub-authors">Dario Bruneo, Francesco Longo, Marco Scarpa, Antonio Puliafito</div>
     <div class="pub-venue">Proceedings of the Workshop on Enabling Technologies Infrastructure for Collaborative Enterprises WETICE<span class="pub-year">2010</span></div>
@@ -982,6 +987,11 @@ permalink: /publications/
     <div class="pub-title"><a href="https://doi.org/10.1109/IPDPS.2010.5470391" target="_blank">QoS assessment of WS-BPEL processes through non-Markovian stochastic Petri nets</a></div>
     <div class="pub-authors">Dario Bruneo, Salvatore Distefano, Francesco Longo, Marco Scarpa</div>
     <div class="pub-venue">Proceedings of the 2010 IEEE International Symposium on Parallel and Distributed Processing IPDPS<span class="pub-year">2010</span></div>
+  </li>
+  <li class="pub-item">
+    <div class="pub-title"><a href="https://doi.org/10.1109/WD.2010.5657711" target="_blank">Reliability assessment of wireless sensor nodes with non-linear battery discharge</a></div>
+    <div class="pub-authors">Dario Bruneo, Salvatore Distefano, Francesco Longo, Antonio Puliafito, Marco Scarpa</div>
+    <div class="pub-venue">2010 IFIP Wireless Days WD<span class="pub-year">2010</span></div>
   </li>
 </ul>
 
